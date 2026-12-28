@@ -1,0 +1,6 @@
+HS Code,Product Category,Imports (USD B),Supplier HHI,Effective Suppliers,Largest Supplier,Largest Supplier Share (%),Top 3 Share (%),Concentration Tier,priority_score,priority_tier,import_contribution_pct,top3_weighted_exposure
+854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",16.58,2511,3.98,"Other Asia, nes",35.8,82.23,Moderate,57.7385,High,57.93151642208246,47.63708595387841
+854239,Electronic integrated circuits; n.e.c. in heading no. 8542,5.36,4191,2.39,China,62.72,83.89,High,43.27974246079614,Moderate,18.728162124388543,15.711055206149549
+854233,Electronic integrated circuits; amplifiers,0.59,6068,1.65,China,77.45,86.29,Very High,42.02390168878166,Moderate,2.0614954577218727,1.778864430468204
+854232,Electronic integrated circuits; memories,6.03,3312,3.02,China,46.46,94.08,High,37.754647768395664,Moderate,21.06918238993711,19.821886792452833
+854290,Parts of electronic integrated circuits,0.06,3403,2.94,China,49.85,86.62,High,24.51775271411339,Lower,0.20964360587002098,0.18159329140461217

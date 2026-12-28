@@ -1,0 +1,17 @@
+{
+    "project_name": "THE SILICON MONOPOLY",
+    "start_year": 2010,
+    "end_year": 2025,
+    "semiconductor_codes": {
+        "HS_8541": "Semiconductor devices",
+        "HS_8542": "Electronic integrated circuits"
+    },
+    "focus_countries": [
+        "India",
+        "China",
+        "United States",
+        "Japan",
+        "South Korea",
+        "Taiwan"
+    ]
+}

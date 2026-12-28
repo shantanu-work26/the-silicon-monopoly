@@ -1,0 +1,6 @@
+Risk Rank,HS Code,Product Category,Imports (USD B),Supplier HHI,Effective Suppliers,Largest Supplier,Largest Supplier Share (%),Top 3 Share (%),Concentration Tier,financial_score,concentration_score,largest_supplier_score,priority_score,priority_tier,priority_rank
+5,854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",16.58,2511,3.98,"Other Asia, nes",35.8,82.23,Moderate,100.0,25.11,35.8,57.7385,High,1
+2,854239,Electronic integrated circuits; n.e.c. in heading no. 8542,5.36,4191,2.39,China,62.72,83.89,High,32.328106151990355,41.91,62.72,43.27974246079614,Moderate,2
+1,854233,Electronic integrated circuits; amplifiers,0.59,6068,1.65,China,77.45,86.29,Very High,3.558504221954162,60.68,77.45,42.02390168878166,Moderate,3
+4,854232,Electronic integrated circuits; memories,6.03,3312,3.02,China,46.46,94.08,High,36.36911942098915,33.12,46.46,37.754647768395664,Moderate,4
+3,854290,Parts of electronic integrated circuits,0.06,3403,2.94,China,49.85,86.62,High,0.3618817852834741,34.03,49.85,24.51775271411339,Lower,5
