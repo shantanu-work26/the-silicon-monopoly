@@ -23,3 +23,7 @@ venv/
 *.tmp
 # Original source datasets — retain locally
 data/raw/
+.streamlit/secrets.toml
+.agents/
+.claude/
+THE_SILICON_MONOPOLY_Final_Report.docx

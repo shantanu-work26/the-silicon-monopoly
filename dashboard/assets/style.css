@@ -1,0 +1,153 @@
+/* =========================================
+   THE SILICON MONOPOLY
+   MIDNIGHT INTELLIGENCE DESIGN SYSTEM
+========================================= */
+
+:root {
+    --bg-main: #10131C;
+    --bg-sidebar: #0B0E16;
+    --bg-card: #191F2E;
+    --bg-card-hover: #20283A;
+    --bg-input: #252D40;
+    --violet: #9275F5;
+    --violet-soft: #B3A2FF;
+    --cyan: #55C6D9;
+    --silver: #E5E9F2;
+    --muted: #9AA5B8;
+    --coral: #F08091;
+    --border: #2B3448;
+}
+
+.stApp { background: var(--bg-main); color: var(--silver); }
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    overflow: visible !important;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border);
+}
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 { color: var(--silver) !important; }
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label { color: var(--muted); }
+[data-testid="stSidebar"] hr, hr { border-color: var(--border); }
+
+[data-testid="stAppViewContainer"] h1,
+[data-testid="stAppViewContainer"] h2,
+[data-testid="stAppViewContainer"] h3,
+[data-testid="stAppViewContainer"] h4 {
+    color: var(--silver) !important;
+    letter-spacing: -0.45px;
+}
+[data-testid="stAppViewContainer"] p,
+[data-testid="stAppViewContainer"] label { color: var(--muted); }
+[data-testid="stCaptionContainer"] { color: var(--muted); }
+
+[data-testid="stMetric"] {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    transition: border-color 0.2s ease;
+    min-width: 0;
+}
+[data-testid="stMetric"]:hover { border-color: #6653A8; }
+[data-testid="stMetricLabel"] { color: var(--muted) !important; }
+[data-testid="stMetricValue"] { color: var(--violet-soft) !important; overflow-wrap: anywhere; }
+[data-testid="stMetricDelta"] { color: var(--cyan) !important; }
+
+[data-baseweb="select"] > div {
+    background: var(--bg-input);
+    border-color: var(--border);
+    color: var(--silver);
+}
+[data-baseweb="select"] span { color: var(--silver); }
+[data-baseweb="popover"], [data-baseweb="menu"] { background: var(--bg-card); }
+[data-baseweb="menu"] li { color: var(--silver); }
+[data-testid="stRadio"] label { color: var(--silver); }
+
+.stButton > button {
+    background: var(--bg-input);
+    color: var(--violet-soft);
+    border: 1px solid #514477;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+.stButton > button:hover {
+    background: var(--violet);
+    color: #FFFFFF;
+    border-color: var(--violet);
+}
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stTextArea"] textarea {
+    background: var(--bg-input);
+    color: var(--silver);
+    border-color: var(--border);
+}
+[data-testid="stCheckbox"] label { color: var(--silver); }
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    max-width: 100%;
+}
+[data-testid="stExpander"] {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary p { color: var(--silver) !important; }
+a { color: var(--cyan) !important; }
+
+/* Plotly: keep the toolbar hidden until hover and lift it into a reserved lane. */
+div[data-testid="stPlotlyChart"] {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    overflow: visible !important;
+    margin-top: 62px !important;
+    margin-bottom: 1.25rem;
+}
+div[data-testid="stPlotlyChart"] .js-plotly-plot,
+div[data-testid="stPlotlyChart"] .plot-container,
+div[data-testid="stPlotlyChart"] .svg-container {
+    overflow: visible !important;
+}
+div[data-testid="stPlotlyChart"] .modebar-container {
+    top: -54px !important;
+    right: 8px !important;
+    z-index: 50 !important;
+}
+div[data-testid="stPlotlyChart"] .modebar {
+    background: rgba(16, 19, 28, 0.97) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    padding: 3px 5px !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+}
+div[data-testid="stPlotlyChart"] .modebar-btn path { fill: #B3A2FF !important; }
+div[data-testid="stPlotlyChart"] .modebar-btn:hover path { fill: #55C6D9 !important; }
+
+/* Avoid clipping in narrow dashboard columns. */
+div[data-testid="stHorizontalBlock"] > div { min-width: 0; }
+div[data-testid="stPlotlyChart"] > div { min-width: 0; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-sidebar); }
+::-webkit-scrollbar-thumb { background: #414B64; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--violet); }
+::selection { background: #6653A8; color: #FFFFFF; }
+
+@media (max-width: 900px) {
+    .block-container { padding-left: 1rem; padding-right: 1rem; }
+    div[data-testid="stPlotlyChart"] { margin-top: 54px !important; }
+    div[data-testid="stPlotlyChart"] .modebar-container { right: 5px !important; top: -47px !important; }
+}

@@ -1,0 +1,578 @@
+
+/* ==========================================================
+   THE SILICON MONOPOLY
+   Semiconductor Trade Intelligence Platform
+   Design: Futuristic / Premium / Minimal
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. GLOBAL THEME
+   ---------------------------------------------------------- */
+
+.stApp {
+    background: #091321;
+    color: #E8F0F7;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stToolbar"] {
+    right: 1rem;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+
+/* ----------------------------------------------------------
+   2. CLICKABLE BRAND HEADER
+   ---------------------------------------------------------- */
+
+.st-key-home_brand {
+    width: fit-content !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    margin: 0 0 1.8rem 0;
+}
+
+.st-key-home_brand [data-testid="stButton"] {
+    width: auto !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+}
+
+.st-key-home_brand button {
+    width: auto !important;
+    min-height: 48px !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    color: #E8F0F7 !important;
+    font-family: "Inter", "Segoe UI", sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+
+    padding: 4px 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+
+    transition: color 0.2s ease;
+}
+
+.st-key-home_brand button p {
+    color: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    letter-spacing: inherit !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    pointer-events: none !important;
+}
+
+.st-key-home_brand button:hover,
+.st-key-home_brand button:hover p {
+    color: #55C6D9 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.st-key-home_brand button:focus,
+.st-key-home_brand button:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   3. TOP NAVIGATION
+   Original tab-style appearance using st.radio
+   ---------------------------------------------------------- */
+
+/* Navigation widget */
+
+.st-key-active_page {
+    width: 100%;
+    margin-bottom: 1.8rem;
+}
+
+/* Radio group */
+
+.st-key-active_page [role="radiogroup"] {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    flex-wrap: wrap !important;
+    gap: 22px !important;
+
+    width: 100% !important;
+    border-bottom: 1px solid #26394D !important;
+    padding: 0 !important;
+}
+
+/* Individual navigation items */
+
+.st-key-active_page [role="radiogroup"] label {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    color: #A9BED1 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    padding: 12px 0 !important;
+    margin: 0 !important;
+
+    cursor: pointer !important;
+    transition: color 0.2s ease;
+}
+
+/* Hide radio circles */
+
+.st-key-active_page [role="radiogroup"] label > div:first-child {
+    display: none !important;
+}
+
+/* Hide native radio input without disabling interaction */
+
+.st-key-active_page [role="radiogroup"] input[type="radio"] {
+    position: absolute !important;
+    opacity: 0 !important;
+    width: 1px !important;
+    height: 1px !important;
+}
+
+/* Navigation text */
+
+.st-key-active_page [role="radiogroup"] label p {
+    color: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    margin: 0 !important;
+}
+
+/* Hover */
+
+.st-key-active_page [role="radiogroup"] label:hover {
+    color: #55C6D9 !important;
+}
+
+/* Selected navigation item */
+
+.st-key-active_page [role="radiogroup"] label:has(input:checked) {
+    color: #55C6D9 !important;
+}
+
+/* Selected underline */
+
+.st-key-active_page [role="radiogroup"] label:has(input:checked)::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #8B72E8;
+    border-radius: 3px 3px 0 0;
+}
+
+
+/* ----------------------------------------------------------
+   4. HERO SECTION
+   ---------------------------------------------------------- */
+
+.hero {
+    padding: 10px 0 38px 0;
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: #55C6D9;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2.2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    color: #F0F5FA;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    margin: 0;
+}
+
+.hero h1 span {
+    color: #55C6D9;
+}
+
+.hero p {
+    color: #A9BED1;
+    font-size: 16px;
+    line-height: 1.85;
+    max-width: 650px;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
+
+
+/* ----------------------------------------------------------
+   5. METRIC CARDS
+   ---------------------------------------------------------- */
+
+[data-testid="stMetric"] {
+    background: #12243A;
+    border: 1px solid #26394D;
+    border-radius: 14px;
+    padding: 24px;
+    transition:
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: #28708A;
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #A9BED1;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F0F5FA;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 12px;
+}
+
+
+/* ----------------------------------------------------------
+   6. MAIN INSIGHT CARD
+   ---------------------------------------------------------- */
+
+.insight {
+    margin-top: 28px;
+    padding: 25px 28px;
+    background: #102B40;
+    border: 1px solid #24506A;
+    border-radius: 14px;
+}
+
+.insight .eyebrow {
+    margin-bottom: 12px;
+}
+
+.insight p {
+    color: #D5E5F0;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ----------------------------------------------------------
+   7. GENERAL TYPOGRAPHY
+   ---------------------------------------------------------- */
+
+h1,
+h2,
+h3 {
+    color: #F0F5FA;
+    font-weight: 700;
+}
+
+p {
+    color: #B4C4D3;
+}
+
+[data-testid="stCaptionContainer"] {
+    color: #8295A8;
+    font-size: 12px;
+}
+
+
+/* ----------------------------------------------------------
+   8. GENERAL BUTTONS
+   ---------------------------------------------------------- */
+
+.stButton > button {
+    background: #12334A;
+    color: #55C6D9;
+    border: 1px solid #24506A;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #19445D;
+    border-color: #55C6D9;
+    color: #FFFFFF;
+}
+
+/* Keep brand button exempt from general button styling */
+
+.st-key-home_brand button,
+.st-key-home_brand button:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   9. INPUTS AND SELECTBOXES
+   ---------------------------------------------------------- */
+
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div {
+    background: #12243A;
+    border-color: #26394D;
+    color: #E8F0F7;
+    border-radius: 8px;
+}
+
+[data-baseweb="select"] span {
+    color: #E8F0F7;
+}
+
+[data-baseweb="popover"] {
+    background: #12243A;
+}
+
+
+/* ----------------------------------------------------------
+   10. DATA TABLES
+   ---------------------------------------------------------- */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #26394D;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* ----------------------------------------------------------
+   11. CHART CONTAINERS
+   ---------------------------------------------------------- */
+
+[data-testid="stPlotlyChart"] {
+    background: #0D1C2D;
+    border: 1px solid #1D344A;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+/* ----------------------------------------------------------
+   12. DIVIDERS
+   ---------------------------------------------------------- */
+
+hr {
+    border-color: #26394D;
+}
+
+
+/* ----------------------------------------------------------
+   13. RESPONSIVE DESIGN
+   ---------------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .st-key-home_brand button {
+        font-size: 16px !important;
+        letter-spacing: 1px !important;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding-top: 38px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .st-key-active_page [role="radiogroup"] {
+        gap: 16px !important;
+    }
+
+    .st-key-active_page [role="radiogroup"] label {
+        font-size: 12px !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 16px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 27px;
+    }
+
+    .insight {
+        padding: 20px;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   14. SUBTLE SCROLLBAR
+   ---------------------------------------------------------- */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #091321;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #26394D;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3B6178;
+}
+
+/* NAVIGATION HOVER FIX */
+
+.st-key-active_page [data-baseweb="radio"] {
+    cursor: pointer !important;
+    transition: color 0.2s ease !important;
+}
+
+/* Hover over the complete navigation item */
+
+.st-key-active_page [data-baseweb="radio"]:hover,
+.st-key-active_page [data-baseweb="radio"]:hover p,
+.st-key-active_page [data-baseweb="radio"]:hover span {
+    color: #55C6D9 !important;
+}
+
+/* Keep selected text highlighted */
+
+.st-key-active_page [data-baseweb="radio"]:has(input:checked),
+.st-key-active_page [data-baseweb="radio"]:has(input:checked) p {
+    color: #55C6D9 !important;
+}
+
+/* =========================================
+   FINAL BRAND + NAVIGATION HOVER FIX
+   ========================================= */
+
+/* BRAND BUTTON — larger and left aligned */
+div[class*="st-key-home_brand"] button {
+    width: fit-content !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 4px 0 !important;
+    min-height: 48px !important;
+}
+
+div[class*="st-key-home_brand"] button p {
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+    color: #E8F0F7 !important;
+    transition: color 0.2s ease !important;
+}
+
+div[class*="st-key-home_brand"] button:hover p {
+    color: #55C6D9 !important;
+}
+
+/* NAVIGATION — hover over the text itself */
+div[data-testid="stRadio"] label {
+    cursor: pointer !important;
+}
+
+div[data-testid="stRadio"] label:hover,
+div[data-testid="stRadio"] label:hover p,
+div[data-testid="stRadio"] label:hover span {
+    color: #55C6D9 !important;
+}
+
+/* Selected navigation item */
+div[data-testid="stRadio"] label:has(input:checked),
+div[data-testid="stRadio"] label:has(input:checked) p {
+    color: #55C6D9 !important;
+}
+
+/* BRAND BUTTON — FIX TEXT CLICK ALIGNMENT */
+
+.st-key-home_brand {
+    width: fit-content !important;
+    margin: 0 0 1.8rem 0 !important;
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+.st-key-home_brand button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: fit-content !important;
+    min-height: 48px !important;
+    height: 48px !important;
+    padding: 0 4px !important;
+    margin: 0 !important;
+    line-height: normal !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    transform: none !important;
+}
+
+.st-key-home_brand button p {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+    pointer-events: none !important;
+    cursor: pointer !important;
+}
